@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="container my-5">
+      <h1 class="mb-5">Bookmarker</h1>
+      <hr class="dots" />
+      <div class="text-center subTitle mb-5">
+        <i class="fa-solid fa-bookmark"></i>
+        <span>Bookmark your favorite sites</span>
+        <i class="fa-solid fa-bookmark"></i>
+      </div>
+      <label for="bookmarkName">
+        <i class="fa-solid fa-book-bookmark mb-3"></i>
+        <span>Site Name</span></label
+      >
+      <br />
+      <input
+      oninput="validateName()"
+        id="webNameInput"
+        class="form-control mb-4"
+        type="text"
+        placeholder="Website Name"
+        aria-label="default input example"
+      />
+      <label for="bookmarkName">
+        <i class="fa-solid fa-link mb-3"></i>
+        <span>Site URL</span></label
+      >
+      <br />
+      <input
+      oninput="validateURL()"
+        id="webUrlInput"
+        class="form-control mb-4"
+        type="text"
+        placeholder="Website URL"
+        aria-label="default input example"
+      />
+
+      <button
+        onclick="addWebsite()"
+        class="btn btn-secondary d-flex text-center justify-content-center mb-4"
+      >
+        Submit
+      </button>
+      <hr class="dots" />
+
+      <table class="table text-center">
+        <thead>
+          <tr>
+            <th scope="col">Index</th>
+            <th scope="col">Website Name</th>
+            <th scope="col">Visit</th>
+            <th scope="col">Delete</th>
+          </tr>
+        </thead>
+        <tbody id="webData"></tbody>
+      </table>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
